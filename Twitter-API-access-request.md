@@ -33,7 +33,7 @@ My area of focus is empowering artists and their fans with the tools to efficien
 One can consider collecting statistics of how "how many times a tweet was shared in Telegram" as analyzing Twitter content. My application will provide users with the means of querying the following information:
 
 - Number of times a particular media from Twitter was shared in Telegram
-- Aggregated number of times media the artist was shared
+- Aggregated number of times media from the artist was shared
 - Statistics per kind of telegram chats where the arts were shared: private/public group, private/public channel, private messages etc.
 
 I am not planning to conduct any kind of scientific research, that requires a dump of millions of Tweets. My analysis will be bounded by giving artists information on how popular their creations are among Telegram users. They can use that information in their own discretion.

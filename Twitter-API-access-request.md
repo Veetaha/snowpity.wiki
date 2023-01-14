@@ -1,6 +1,6 @@
 Here are the questions I had to address from Twitter to get access to their APIs.
 
-1. The core use case, intent, or business purpose for your use of the Twitter APIs.
+**1. The core use case, intent, or business purpose for your use of the Twitter APIs.**
 
 > Please note, “business purpose” in this context includes uses not necessarily connected to a commercial business. We require information about the problem, user story, or the overall goal your use of Twitter content is intended to address.
 
@@ -26,7 +26,7 @@ In my real job, I am employed as a team lead developer focused on writing backen
 
 My area of focus is empowering artists and their fans with the tools to efficiently share art creations and to get artists their deserved recognition.
 
-2. If you intend to analyze Tweets, Twitter users, or their content, please share details about the analyses you plan to conduct, and the methods or techniques.
+**2. If you intend to analyze Tweets, Twitter users, or their content, please share details about the analyses you plan to conduct, and the methods or techniques.**
 
 > Note that “analyze” in this context includes any form of processing performed on Twitter content. Please provide as detailed and exhaustive an explanation as possible of your intended use case.
 
@@ -38,7 +38,7 @@ One can consider collecting statistics of how "how many times a tweet was shared
 
 I am not planning to conduct any kind of scientific research, that requires a dump of millions of Tweets. My analysis will be bounded by giving artists information on how popular their creations are among Telegram users. They can use that information in their own discretion.
 
-3. If your use involves Tweeting, Retweeting, or liking content, share how you will interact with Twitter users or their content.
+**3. If your use involves Tweeting, Retweeting, or liking content, share how you will interact with Twitter users or their content.**
 
 In the future, I plan to implement a feature where users will be able to like and retweet the art that was shared via my bot right from Telegram. The users will be able to click a button to like, and a button to retweet from the Telegram chat, and my bot will do that for the linked tweet using the access token obtained from OAuth 2.0 Authorization Code Flow with PKCE.
 
@@ -48,7 +48,7 @@ Here is an example of a similar feature implemented by another bot (I don't own 
 
 The users will be able to press 'like' and 'retweet' buttons directly under the message.
 
-4. If you’ll display Twitter content off of Twitter, please explain how, and where, Tweets and Twitter content will be displayed to users of your product or service, including whether Tweets and Twitter content will be displayed at row level, or aggregated.
+**4. If you’ll display Twitter content off of Twitter, please explain how, and where, Tweets and Twitter content will be displayed to users of your product or service, including whether Tweets and Twitter content will be displayed at row level, or aggregated.**
 
 The media from Twitter's tweets will be displayed to the users in Telegram chats. I am unsure what "displaying at row level or aggregated" means. I will forward the image from Twitter to Telegram as a message in Telegram, and add captions to that message that contain https://twitter.com links to the tweet where the media originates from. You may also see an example of bot usage and how content is displayed to users from another platform (derpibooru) here:
 

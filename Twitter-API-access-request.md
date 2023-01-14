@@ -55,7 +55,3 @@ The media from Twitter's tweets will be displayed to the users in Telegram chats
 https://user-images.githubusercontent.com/36276403/209577979-b0ace368-4bea-4a10-a687-d3f24cbed6a2.mp4
 
 The same approach will be taken with Twitter.
-
-## P.S.
-
-I am currently using an API token obtained from my friend from Georgia. They got access to Twitter API without going thru this approval process. I, as a citizen of Ukraine, for a reason not known to me, have to go thru this process, which seems unfair to me. Could you explain why I can't get essential API access, without going thru this process, which is exhausting? Again, my friend didn't have to go thru this process and got essential API access immediately.
